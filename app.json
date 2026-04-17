@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Livro de Receitas",
+    "slug": "app-mae-mobile",
+
+    "android": {
+      "appName": "Livro de Receitas",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.bruno_dev.appmaemobile",
+
+      // 🔥 ADICIONE ISSO AQUI
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"]
+    },
+
+    "extra": {
+      "eas": {
+        "projectId": "25ee74e9-a8b1-44df-9e42-b5a754ee0963"
+      }
+    }
+  }
+}
