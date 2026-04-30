@@ -1,50 +1,94 @@
-# Welcome to your Expo app 👋
+# 📱 Livro de Receitas Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido com React Native + Expo para armazenamento de receitas pessoais de forma digital, substituindo anotações em papel.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Funcionalidades
 
-   ```bash
-   npm install
-   ```
+* ✅ Criar receitas
+* ✏️ Editar receitas
+* 🗑️ Excluir receitas
+* ⭐ Favoritar receitas
+* 🔍 Busca em tempo real
+* 🖼️ Upload de imagens
+* 🎥 Link de vídeo (YouTube, etc)
+* 🌙 Modo Dark/Light
+* 💾 Persistência de dados local (AsyncStorage)
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🛠️ Tecnologias utilizadas
 
-In the output, you'll find options to open the app in a
+* React Native
+* Expo
+* TypeScript
+* AsyncStorage
+* Expo Image Picker
+* Context API (tema dark/light)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📸 Screenshots
 
-## Get a fresh project
+### 🏠 Tela Inicial
 
-When you're ready, run:
+![Home](assets/screenshots/home.png)
+
+### 🔍 Explorar
+
+![Explore](assets/screenshots/explore.png)
+
+### 📖 Detalhes da Receita
+
+![Detalhes](assets/screenshots/detalhes.png)
+
+### ➕ Adicionar Receita
+
+![Adicionar](assets/screenshots/adicionar.png)
+
+### 🌙 Dark Mode
+
+![Dark](assets/screenshots/dark-mode.png)
+
+---
+
+## 💡 Sobre o projeto
+
+Este projeto foi desenvolvido com o objetivo de praticar desenvolvimento mobile e resolver um problema real: evitar o uso de papel para armazenar receitas.
+
+Durante o desenvolvimento, trabalhei principalmente em:
+
+* Experiência do usuário (UX)
+* Organização de código
+* Identificação e correção de bugs em tempo real
+* Persistência de dados local
+* Estrutura escalável para backend futuro
+
+---
+
+## 🔮 Possíveis melhorias
+
+* Integração com backend (Firebase / Supabase)
+* Login de usuário
+* Backup em nuvem
+* Compartilhamento de receitas
+* Notificações
+
+---
+
+## 📦 Como rodar o projeto
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 👨‍💻 Autor
 
-To learn more about developing your project with Expo, look at the following resources:
+Desenvolvido por **Bruno Souza**
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+* 💼 LinkedIn: https://www.linkedin.com/in/bruno-de-lima-souza
+* 💻 GitHub: https://github.com/brunolsouzadev-a11y
